@@ -1,0 +1,6 @@
+python-binance
+openai
+python-dotenv
+matplotlib
+pandas
+tiktoken
